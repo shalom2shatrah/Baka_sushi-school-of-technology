@@ -1,0 +1,27 @@
+*{
+    background-color: #ffdfb8;
+    padding: 0;
+    margin: auto;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+.index{
+    display: flex;
+    color: blueviolet;
+}
+.index nav ul a{
+    color: rgb(23, 224, 5);
+    text-decoration: double;
+    font-weight: bold;
+}
+.index nav ul a:hover{
+    color: blueviolet;
+}
+h1,h2{
+    text-align: center;
+
+}
+p{
+    font-weight: bold;
+    color: blueviolet;
+}
